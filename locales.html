@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ALTO RECOLETA - Locales Comerciales</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <a href="#contenido" class="skip-link">Saltar al contenido principal</a>
+
+    <header class="site-header">
+        <div class="logo-area">
+            <a href="index.html">
+                <img src="imagenes/logoaltorecoleta.jpg" alt="ALTO RECOLETA" class="logo-img">
+            </a>
+        </div>
+        <button class="menu-toggle" aria-label="Abrir menú de navegación" aria-expanded="false">
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+        </button>
+        <nav class="main-nav" aria-label="Navegación principal">
+            <ul class="nav-list">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="servicios.html">Servicios</a></li>
+                <li><a href="entretenimientos.html">Entretenimientos</a></li>
+                <li><a href="locales.html" aria-current="page">Locales</a></li>
+                <li><a href="ofertas.html">Ofertas</a></li>
+                <li><a href="gastronomia.html">Gastronomía</a></li>
+                <li><a href="contacto.html">Contacto </a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="contenido">
+        <section class="pagina-titulo">
+            <h2> Locales</h2>
+            <p>Descubrí todos nuestros locales y encontrá su ubicación en el mapa interactivo</p>
+        </section>
+
+        <section class="buscador-locales-simple">
+            <div class="search-input-wrapper">
+                <svg class="search-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <path d="m21 21-4.35-4.35"></path>
+                </svg>
+                <input
+                    type="text"
+                    id="searchLocalInput"
+                    name="searchLocalInput"
+                    placeholder="Buscar local..."
+                    aria-label="Buscar local"
+                >
+            </div>
+        </section>
+
+        <section class="filtros-categorias">
+            <button class="filtro-btn active" data-categoria="todos">NUESTROS LOCALES</button>
+            <button class="filtro-btn" data-categoria="moda">MODA</button>
+            <button class="filtro-btn" data-categoria="hogar">HOGAR</button>
+            <button class="filtro-btn" data-categoria="belleza">BELLEZA</button>
+            <button class="filtro-btn" data-categoria="deportes">DEPORTES</button>
+        </section>
+
+        <section class="grid-locales">
+            <article class="local-grid-card" data-categoria="moda" data-nombre="PANDORA" data-website="https://pia-rossano.github.io/Pandora/productos.html">
+                <div class="local-imagen">
+                    <img src="imagenes/logopandora.png" alt="PANDORA">
+                </div>
+                <div class="local-info">
+                    <h3>PANDORA</h3>
+                    <div class="local-botones">
+                        <button class="btn-ver-mapa" data-local="PANDORA">Ver en el Mapa</button>
+                        <a href="https://pia-rossano.github.io/Pandora/productos.html" class="btn-ver-web" target="_blank">Ver Sitio Web</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="local-grid-card" data-categoria="hogar" data-nombre="FILL COMPLEMENTOS" data-website="https://rmontiel-uade.github.io/EntregaFinalLocalComercial/">
+                <div class="local-imagen">
+                    <img src="imagenes/logofill.png" alt="FILL COMPLEMENTOS">
+                </div>
+                <div class="local-info">
+                    <h3>FILL COMPLEMENTOS</h3>
+                    <div class="local-botones">
+                        <button class="btn-ver-mapa" data-local="FILL COMPLEMENTOS">Ver en el Mapa</button>
+                        <a href="https://rmontiel-uade.github.io/EntregaFinalLocalComercial/" class="btn-ver-web" target="_blank">Ver Sitio Web</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="local-grid-card" data-categoria="moda" data-nombre="CAROCUORE" data-website="https://abyanselmi.github.io/tposegundaentrega/">
+                <div class="local-imagen">
+
+                    <img src="imagenes/logocarocuore.png" alt="CAROCUORE">
+                </div>
+                <div class="local-info">
+                    <h3>CAROCUORE</h3>
+                    <div class="local-botones">
+                        <button class="btn-ver-mapa" data-local="CAROCUORE">Ver en el Mapa</button>
+                        <a href="https://abyanselmi.github.io/tposegundaentrega/" class="btn-ver-web" target="_blank">Ver Sitio Web</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="local-grid-card" data-categoria="deportes" data-nombre="ZIUR MOCHILAS" data-website="https://vickysaldanoiphone-png.github.io/localcomercial/">
+                <div class="local-imagen">
+                    <img src="imagenes/logoziur.png" alt="ZIUR MOCHILAS">
+                </div>
+                <div class="local-info">
+                    <h3>ZIUR MOCHILAS</h3>
+                    <div class="local-botones">
+                        <button class="btn-ver-mapa" data-local="ZIUR MOCHILAS">Ver en el Mapa</button>
+                        <a href="https://vickysaldanoiphone-png.github.io/localcomercial/" class="btn-ver-web" target="_blank">Ver Sitio Web</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="local-grid-card" data-categoria="belleza" data-nombre="PAMADEI COSMÉTICOS" data-website="https://melina459.github.io/localcomercialpamadei/">
+                <div class="local-imagen">
+                    <img src="imagenes/logopamadei.png" alt="PAMADEI COSMÉTICOS">
+                </div>
+                <div class="local-info">
+                    <h3>PAMADEI COSMÉTICOS</h3>
+                    <div class="local-botones">
+                        <button class="btn-ver-mapa" data-local="PAMADEI COSMÉTICOS">Ver en el Mapa</button>
+                        <a href="https://melina459.github.io/localcomercialpamadei/" class="btn-ver-web" target="_blank">Ver Sitio Web</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="local-grid-card hidden" data-categoria="moda" data-nombre="ZARA" data-website="https://www.zara.com/ar/">
+                <div class="local-imagen">
+                    <img src="imagenes/logozara.png" alt="ZARA">
+                </div>
+                <div class="local-info">
+                    <h3>ZARA</h3>
+                    <div class="local-botones">
+                        <button class="btn-ver-mapa" data-local="ZARA">Ver en el Mapa</button>
+                        <a href="https://www.zara.com/ar/" class="btn-ver-web" target="_blank">Ver Sitio Web</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="local-grid-card hidden" data-categoria="moda" data-nombre="KOSIUKO" data-website="https://www.kosiuko.com/">
+                <div class="local-imagen">
+                    <img src="imagenes/logokosiuko.png" alt="KOSIUKO">
+                </div>
+                <div class="local-info">
+                    <h3>KOSIUKO</h3>
+                    <div class="local-botones">
+                        <button class="btn-ver-mapa" data-local="KOSIUKO">Ver en el Mapa</button>
+                        <a href="https://www.kosiuko.com/" class="btn-ver-web" target="_blank">Ver Sitio Web</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="local-grid-card hidden" data-categoria="moda" data-nombre="POLO" data-website="https://www.ralphlauren.com/">
+                <div class="local-imagen">
+                    <img src="imagenes/logopolo.png" alt="POLO">
+                </div>
+                <div class="local-info">
+                    <h3>POLO</h3>
+                    <div class="local-botones">
+                        <button class="btn-ver-mapa" data-local="POLO">Ver en el Mapa</button>
+                        <a href="https://www.ralphlauren.com/" class="btn-ver-web" target="_blank">Ver Sitio Web</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="local-grid-card hidden" data-categoria="hogar" data-nombre="EASY" data-website="https://www.easy.com.ar/">
+                <div class="local-imagen">
+                    <img src="imagenes/logoeasy.png" alt="EASY">
+                </div>
+                <div class="local-info">
+                    <h3>EASY</h3>
+                    <div class="local-botones">
+                        <button class="btn-ver-mapa" data-local="EASY">Ver en el Mapa</button>
+                        <a href="https://www.easy.com.ar/" class="btn-ver-web" target="_blank">Ver Sitio Web</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="local-grid-card hidden" data-categoria="hogar" data-nombre="GANGA HOME" data-website="https://www.gangahome.com.ar/">
+                <div class="local-imagen">
+                    <img src="imagenes/logogangahome.png" alt="GANGA HOME">
+                </div>
+                <div class="local-info">
+                    <h3>GANGA HOME</h3>
+                    <div class="local-botones">
+                        <button class="btn-ver-mapa" data-local="GANGA HOME">Ver en el Mapa</button>
+                        <a href="https://www.gangahome.com.ar/" class="btn-ver-web" target="_blank">Ver Sitio Web</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="local-grid-card hidden" data-categoria="belleza" data-nombre="MAC" data-website="https://www.maccosmetics.com.ar/">
+                <div class="local-imagen">
+                    <img src="imagenes/logomac.png" alt="MAC">
+                </div>
+                <div class="local-info">
+                    <h3>MAC</h3>
+                    <div class="local-botones">
+                        <button class="btn-ver-mapa" data-local="MAC">Ver en el Mapa</button>
+                        <a href="https://www.maccosmetics.com.ar/" class="btn-ver-web" target="_blank">Ver Sitio Web</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="local-grid-card hidden" data-categoria="belleza" data-nombre="PIGMENTO" data-website="https://www.perfumeriaspigmento.com.ar/">
+                <div class="local-imagen">
+                    <img src="imagenes/logopigmento.png" alt="PIGMENTO">
+                </div>
+                <div class="local-info">
+                    <h3>PIGMENTO</h3>
+                    <div class="local-botones">
+                        <button class="btn-ver-mapa" data-local="PIGMENTO">Ver en el Mapa</button>
+                        <a href="https://www.perfumeriaspigmento.com.ar/" class="btn-ver-web" target="_blank">Ver Sitio Web</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="local-grid-card hidden" data-categoria="belleza" data-nombre="ROUGE" data-website="https://www.perfumeriasrouge.com/">
+                <div class="local-imagen">
+                    <img src="imagenes/logorouge.png" alt="ROUGE">
+                </div>
+                <div class="local-info">
+                    <h3>ROUGE</h3>
+                    <div class="local-botones">
+                        <button class="btn-ver-mapa" data-local="ROUGE">Ver en el Mapa</button>
+                        <a href="https://www.perfumeriasrouge.com/" class="btn-ver-web" target="_blank">Ver Sitio Web</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="local-grid-card hidden" data-categoria="deportes" data-nombre="ADIDAS" data-website="https://www.adidas.com.ar/">
+                <div class="local-imagen">
+                    <img src="imagenes/logoadidas.png" alt="ADIDAS">
+                </div>
+                <div class="local-info">
+                    <h3>ADIDAS</h3>
+                    <div class="local-botones">
+                        <button class="btn-ver-mapa" data-local="ADIDAS">Ver en el Mapa</button>
+                        <a href="https://www.adidas.com.ar/" class="btn-ver-web" target="_blank">Ver Sitio Web</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="local-grid-card hidden" data-categoria="deportes" data-nombre="NIKE" data-website="https://www.nike.com.ar/">
+                <div class="local-imagen">
+                    <img src="imagenes/logonike.png" alt="NIKE">
+                </div>
+                <div class="local-info">
+                    <h3>NIKE</h3>
+                    <div class="local-botones">
+                        <button class="btn-ver-mapa" data-local="NIKE">Ver en el Mapa</button>
+                        <a href="https://www.nike.com.ar/" class="btn-ver-web" target="_blank">Ver Sitio Web</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="local-grid-card hidden" data-categoria="deportes" data-nombre="PUMA" data-website="https://www.puma.com/ar/es/">
+                <div class="local-imagen">
+                    <img src="imagenes/logopuma.png" alt="PUMA">
+                </div>
+                <div class="local-info">
+                    <h3>PUMA</h3>
+                    <div class="local-botones">
+                        <button class="btn-ver-mapa" data-local="PUMA">Ver en el Mapa</button>
+                        <a href="https://www.puma.com/ar/es/" class="btn-ver-web" target="_blank">Ver Sitio Web</a>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+        <section class="mapa-interactivo-section">
+            <div class="mapa-interactivo-container">
+                <!-- Controles de zoom -->
+                <div class="controles-zoom">
+                    <button id="zoomInBtn" class="zoom-control" aria-label="Acercar zoom">+</button>
+                    <button id="zoomOutBtn" class="zoom-control" aria-label="Alejar zoom">−</button>
+                    <button id="resetZoomBtn" class="zoom-control reset-control" aria-label="Restablecer vista">⌂</button>
+                </div>
+                
+                <div class="mapa-wrapper" id="mapaWrapper">
+                    <img src="imagenes/mapa.png" alt="Mapa interactivo de ALTO RECOLETA" style="width: 100%; height: auto; display: block; position: relative;">
+                    
+                    <!-- Pines ubicados exactamente sobre los números del mapa -->
+                    <!-- Local 13 - arriba izquierda -->
+                    <div class="pin-local" data-local="PANDORA" style="position: absolute; top: 10%; left: 16%;" tabindex="0" role="button" aria-label="PANDORA">
+                        <div class="pin-icon">📍</div>
+                    </div>
+                    
+                    <!-- Local 16 - arriba centro-izq -->
+                    <div class="pin-local" data-local="FILL COMPLEMENTOS" style="position: absolute; top: 10%; left: 22%;" tabindex="0" role="button" aria-label="FILL COMPLEMENTOS">
+                        <div class="pin-icon">📍</div>
+                    </div>
+                    
+                    <!-- Local 18 - arriba centro -->
+                    <div class="pin-local" data-local="KOSIUKO" style="position: absolute; top: 10%; left: 28%;" tabindex="0" role="button" aria-label="KOSIUKO">
+                        <div class="pin-icon">📍</div>
+                    </div>
+                    
+                    <!-- Local 19 - arriba centro-der -->
+                    <div class="pin-local" data-local="ZARA" style="position: absolute; top: 10%; left: 34%;" tabindex="0" role="button" aria-label="ZARA">
+                        <div class="pin-icon">📍</div>
+                    </div>
+                    
+                    <!-- Local 10 - izquierda medio -->
+                    <div class="pin-local" data-local="POLO" style="position: absolute; top: 35%; left: 8%;" tabindex="0" role="button" aria-label="POLO">
+                        <div class="pin-icon">📍</div>
+                    </div>
+                    
+                    <!-- Local 21 - centro izquierda -->
+                    <div class="pin-local" data-local="EASY" style="position: absolute; top: 35%; left: 25%;" tabindex="0" role="button" aria-label="EASY">
+                        <div class="pin-icon">📍</div>
+                    </div>
+                    
+                    <!-- Local 28 - centro -->
+                    <div class="pin-local" data-local="GANGA HOME" style="position: absolute; top: 35%; left: 35%;" tabindex="0" role="button" aria-label="GANGA HOME">
+                        <div class="pin-icon">📍</div>
+                    </div>
+                    
+                    <!-- Local 31 - centro derecha -->
+                    <div class="pin-local" data-local="CAROCUORE" style="position: absolute; top: 35%; left: 50%;" tabindex="0" role="button" aria-label="CAROCUORE">
+                        <div class="pin-icon">📍</div>
+                    </div>
+                    
+                    <!-- Local 33 - centro derecha 2 -->
+                    <div class="pin-local" data-local="PAMADEI COSMÉTICOS" style="position: absolute; top: 35%; left: 57%;" tabindex="0" role="button" aria-label="PAMADEI COSMÉTICOS">
+                        <div class="pin-icon">📍</div>
+                    </div>
+                    
+                    <!-- Local 35 - centro derecha 3 -->
+                    <div class="pin-local" data-local="MAC" style="position: absolute; top: 35%; left: 64%;" tabindex="0" role="button" aria-label="MAC">
+                        <div class="pin-icon">📍</div>
+                    </div>
+                    
+                    <!-- Local 08 - abajo izquierda -->
+                    <div class="pin-local" data-local="PIGMENTO" style="position: absolute; top: 52%; left: 14%;" tabindex="0" role="button" aria-label="PIGMENTO">
+                        <div class="pin-icon">📍</div>
+                    </div>
+                    
+                    <!-- Local 06 - abajo izquierda 2 -->
+                    <div class="pin-local" data-local="ROUGE" style="position: absolute; top: 52%; left: 20%;" tabindex="0" role="button" aria-label="ROUGE">
+                        <div class="pin-icon">📍</div>
+                    </div>
+                    
+                    <!-- Local 03 - abajo izquierda 3 -->
+                    <div class="pin-local" data-local="ZIUR MOCHILAS" style="position: absolute; top: 52%; left: 25%;" tabindex="0" role="button" aria-label="ZIUR MOCHILAS">
+                        <div class="pin-icon">📍</div>
+                    </div>
+                    
+                    <!-- Local 01 - abajo centro izquierda -->
+                    <div class="pin-local" data-local="ADIDAS" style="position: absolute; top: 52%; left: 30%;" tabindex="0" role="button" aria-label="ADIDAS">
+                        <div class="pin-icon">📍</div>
+                    </div>
+                    
+                    <!-- Local 57 - abajo centro -->
+                    <div class="pin-local" data-local="NIKE" style="position: absolute; top: 52%; left: 43%;" tabindex="0" role="button" aria-label="NIKE">
+                        <div class="pin-icon">📍</div>
+                    </div>
+                    
+                    <!-- Local 56 - abajo centro 2 -->
+                    <div class="pin-local" data-local="PUMA" style="position: absolute; top: 52%; left: 49%;" tabindex="0" role="button" aria-label="PUMA">
+                        <div class="pin-icon">📍</div>
+                    </div>
+                </div>
+                    
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>© 2025 ALTO RECOLETA - Derechos Reservados</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

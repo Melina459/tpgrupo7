@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ALTO RECOLETA - Entretenimientos</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <a href="#contenido" class="skip-link">Saltar al contenido principal</a>
+
+    <header class="site-header">
+        <div class="logo-area">
+            <a href="index.html">
+                <img src="imagenes/logoaltorecoleta.jpg" alt="ALTO RECOLETA" class="logo-img">
+            </a>
+        </div>
+        <button class="menu-toggle" aria-label="Abrir menú de navegación" aria-expanded="false">
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+        </button>
+        <nav class="main-nav" aria-label="Navegación principal">
+            <ul class="nav-list">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="servicios.html">Servicios</a></li>
+                <li><a href="entretenimientos.html" aria-current="page">Entretenimientos</a></li>
+                <li><a href="locales.html">Locales</a></li>
+                <li><a href="ofertas.html">Ofertas</a></li>
+                <li><a href="gastronomia.html">Gastronomía</a></li>
+                <li><a href="contacto.html">Contacto </a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="contenido">
+        <section class="pagina-titulo">
+            <h2>Entretenimientos</h2>
+        </section>
+
+        <section class="servicios-section">
+            <div class="servicios-container">
+                <article class="servicio-item" data-servicio="cine">
+                    <div class="servicio-imagen" style="background-image: url('imagenes/cine.png');">
+                        <div class="servicio-overlay">
+                            <div class="servicio-numero">01</div>
+                            <h3>CINE 4D</h3>
+                            <button class="btn-ver-mas">Más información</button>
+                        </div>
+                    </div>
+                    <div class="servicio-descripcion">
+                        <button class="cerrar-descripcion" aria-label="Cerrar">×</button>
+                        <h3>CINE 4D</h3>
+                        <p>Experiencias inmersivas con sonido envolvente y efectos especiales. Disfrutá de los últimos estrenos con tecnología de punta.</p>
+                        <p class="servicio-extra">Horarios: Todos los días de 12 a 23hs. Reservá tus entradas online.</p>
+                    </div>
+                </article>
+
+                <article class="servicio-item" data-servicio="gamer">
+                    <div class="servicio-imagen" style="background-image: url('imagenes/zonagamer.png');">
+                        <div class="servicio-overlay">
+                            <div class="servicio-numero">02</div>
+                            <h3>ZONA GAMER</h3>
+                            <button class="btn-ver-mas">Más información</button>
+                        </div>
+                    </div>
+                    <div class="servicio-descripcion">
+                        <button class="cerrar-descripcion" aria-label="Cerrar">×</button>
+                        <h3>ZONA GAMER</h3>
+                        <p>Consolas de última generación, realidad virtual y torneos semanales. Conectate con otros gamers en nuestro espacio especializado.</p>
+                        <p class="servicio-extra">Torneos los fines de semana. Membresía disponible.</p>
+                    </div>
+                </article>
+
+                <article class="servicio-item" data-servicio="cultural">
+                    <div class="servicio-imagen" style="background-image: url('imagenes/espaciocultural.png');">
+                        <div class="servicio-overlay">
+                            <div class="servicio-numero">03</div>
+                            <h3>ESPACIO CULTURAL</h3>
+                            <button class="btn-ver-mas">Más información</button>
+                        </div>
+                    </div>
+                    <div class="servicio-descripcion">
+                        <button class="cerrar-descripcion" aria-label="Cerrar">×</button>
+                        <h3>ESPACIO CULTURAL</h3>
+                        <p>Exposiciones de arte, ferias de libros y presentaciones en vivo. Un lugar de encuentro para la cultura y la creatividad.</p>
+                        <p class="servicio-extra">Exposiciones rotativas cada mes. Entrada gratuita.</p>
+                    </div>
+                </article>
+
+                <article class="servicio-item" data-servicio="kids">
+                    <div class="servicio-imagen" style="background-image: url('imagenes/zonakids.png');">
+                        <div class="servicio-overlay">
+                            <div class="servicio-numero">04</div>
+                            <h3>ÁREA KIDS</h3>
+                            <button class="btn-ver-mas">Más información</button>
+                        </div>
+                    </div>
+                    <div class="servicio-descripcion">
+                        <button class="cerrar-descripcion" aria-label="Cerrar">×</button>
+                        <h3>ÁREA KIDS</h3>
+                        <p>Juegos seguros, talleres y actividades guiadas para los más pequeños. Un espacio pensado para que los niños se diviertan mientras vos comprás.</p>
+                        <p class="servicio-extra">Supervisión profesional. Ingreso con adulto responsable.</p>
+                    </div>
+                </article>
+
+                <article class="servicio-item" data-servicio="bowling">
+                    <div class="servicio-imagen" style="background-image: url('imagenes/bowling.png');">
+                        <div class="servicio-overlay">
+                            <div class="servicio-numero">05</div>
+                            <h3>BOWLING</h3>
+                            <button class="btn-ver-mas">Más información</button>
+                        </div>
+                    </div>
+                    <div class="servicio-descripcion">
+                        <button class="cerrar-descripcion" aria-label="Cerrar">×</button>
+                        <h3>BOWLING</h3>
+                        <p>8 pistas de bowling modernas con sistema de puntuación digital. Ideal para compartir con amigos y familia.</p>
+                        <p class="servicio-extra">Reservas disponibles para eventos y cumpleaños.</p>
+                    </div>
+                </article>
+
+                <article class="servicio-item" data-servicio="arcade">
+                    <div class="servicio-imagen" style="background-image: url('imagenes/sacoa.png');">
+                        <div class="servicio-overlay">
+                            <div class="servicio-numero">06</div>
+                            <h3>SACOA</h3>
+                            <button class="btn-ver-mas">Más información</button>
+                        </div>
+                    </div>
+                    <div class="servicio-descripcion">
+                        <button class="cerrar-descripcion" aria-label="Cerrar">×</button>
+                        <h3>SACOA</h3>
+                        <p>Máquinas clásicas y modernas. Revivé los juegos de tu infancia o descubrí nuevos desafíos.</p>
+                        <p class="servicio-extra">Más de 50 máquinas disponibles. Fichas y pases diarios.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>© 2025 ALTO RECOLETA - Derechos Reservados</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

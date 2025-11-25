@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ALTO RECOLETA - Inicio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <a href="#contenido" class="skip-link">Saltar al contenido principal</a>
+
+    <header class="site-header">
+        <div class="logo-area">
+            <a href="index.html">
+                <img src="imagenes/logoaltorecoleta.jpg" alt="ALTO RECOLETA" class="logo-img">
+            </a>
+        </div>
+        <button class="menu-toggle" aria-label="Abrir menú de navegación" aria-expanded="false">
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+        </button>
+        <nav class="main-nav" aria-label="Navegación principal">
+            <ul class="nav-list">
+                <li><a href="index.html" aria-current="page">Inicio</a></li>
+                <li><a href="servicios.html">Servicios</a></li>
+                <li><a href="entretenimientos.html">Entretenimientos</a></li>
+                <li><a href="locales.html">Locales</a></li>
+                <li><a href="ofertas.html">Ofertas</a></li>
+                <li><a href="gastronomia.html">Gastronomía</a></li>
+                <li><a href="contacto.html">Contacto </a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="contenido">
+        <section class="hero-banner" aria-labelledby="titulo-inicio">
+            <div class="hero-content">
+                <div class="hero-texto">
+                    <h2 id="titulo-inicio" class="hero-title">
+                        TU DESTINO<br>
+                        PARA COMPRAR Y<br>
+                        <span class="hero-highlight">DISFRUTAR</span>
+                    </h2>
+                    <div class="hero-buttons">
+                        <a class="btn-primario btn-hero" href="locales.html">Conocé Nuestros Locales</a>
+                    </div>
+                </div>
+                <div class="hero-imagen">
+                    <img src="imagenes/shopping.png" alt="ALTO RECOLETA" class="hero-img">
+                </div>
+            </div>
+        </section>
+
+        <!-- Marquee de texto animado -->
+        <section class="texto-marquee" aria-hidden="true">
+            <div class="marquee-content">
+                <span>MODA – ARTE – DECORACIÓN – MÚSICA – LIFESTYLE – GASTRONOMÍA – </span>
+                <span>MODA – ARTE – DECORACIÓN – MÚSICA – LIFESTYLE – GASTRONOMÍA – </span>
+                <span>MODA – ARTE – DECORACIÓN – MÚSICA – LIFESTYLE – GASTRONOMÍA – </span>
+                <span>MODA – ARTE – DECORACIÓN – MÚSICA – LIFESTYLE – GASTRONOMÍA – </span>
+            </div>
+        </section>
+
+        <!-- Sección de Presentación -->
+        <section class="presentacion-section" aria-labelledby="titulo-presentacion">
+            <div class="presentacion-content">
+                <div class="presentacion-info">
+                    <h2 id="titulo-presentacion">SOBRE ALTO RECOLETA</h2>
+                    <p class="descripcion-principal">
+                        ALTO RECOLETA es el centro comercial más innovador de la ciudad, donde convergen moda, arte, gastronomía y entretenimiento en un espacio único diseñado para toda la familia.
+                    </p>
+                    <p class="descripcion-principal">
+                        Con locales comerciales, patio de comidas gourmet, cines de última generación, espacios culturales y áreas de recreación, te ofrecemos una experiencia de compra y ocio incomparable. Este sitio web te permite explorar nuestros locales con un mapa interactivo, conocer las promociones vigentes, consultar la cartelera de entretenimiento, descubrir opciones gastronómicas y contactarnos mediante nuestro chatbot asistente.
+                    </p>
+                </div>
+                <div class="presentacion-video">
+                    <div class="video-container">
+                        <video 
+                            controls
+                            autoplay
+                            muted
+                            loop>
+                            <source src="imagenes/altorecoleta.mp4" type="video/mp4">
+                            Tu navegador no soporta el video.
+                        </video>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección de Novedades y Promociones -->
+        <section class="promociones-section" aria-labelledby="seccion-promociones">
+            <h2 id="seccion-promociones">NOVEDADES Y PROMOCIONES</h2>
+            <div class="cards-grid">
+                <article class="promo-card" aria-label="Parking Gratis">
+                    <div class="promo-image" style="background-image: url('imagenes/parking.jpg'); background-size: cover; background-position: center;"></div>
+                    <h3>¡Disfrutá 2hs de parking gratis!</h3>
+                    <p>Aprovechá estacionamiento gratuito por dos horas en tu visita.</p>
+                </article>
+
+                <article class="promo-card" aria-label="Descuentos especiales">
+                    <div class="promo-image" style="background-image: url('imagenes/appa.png'); background-size: cover; background-position: center;"></div>
+                    <h3>Disfrutá descuentos especiales junto a ¡appa!</h3>
+                    <p>Beneficios exclusivos para socios en locales adheridos.</p>
+                </article>
+
+                <article class="promo-card" aria-label="Pet Friendly">
+                    <div class="promo-image" style="background-image: url('imagenes/petfriendly.png'); background-size: cover; background-position: center;"></div>
+                    <h3>Trae a tu mascota y viví altos momentos</h3>
+                    <p>ALTO RECOLETA es pet-friendly. ¡Tu mascota es bienvenida!</p>
+                </article>
+            </div>
+            <div class="ver-todas-container">
+                <a href="ofertas.html" class="btn-ver-todas">Ver todas</a>
+            </div>
+        </section>
+
+        <!-- Marquee de texto animado (segunda instancia) -->
+        <section class="texto-marquee" aria-hidden="true">
+            <div class="marquee-content">
+                <span>MODA – ARTE – DECORACIÓN – MÚSICA – LIFESTYLE – GASTRONOMÍA – </span>
+                <span>MODA – ARTE – DECORACIÓN – MÚSICA – LIFESTYLE – GASTRONOMÍA – </span>
+                <span>MODA – ARTE – DECORACIÓN – MÚSICA – LIFESTYLE – GASTRONOMÍA – </span>
+                <span>MODA – ARTE – DECORACIÓN – MÚSICA – LIFESTYLE – GASTRONOMÍA – </span>
+            </div>
+        </section>
+
+        <!-- Sección Cómo Llegar -->
+        <section class="como-llegar" aria-labelledby="titulo-como-llegar">
+            <div class="como-llegar-content">
+                <div class="como-llegar-info">
+                    <h2 id="titulo-como-llegar">Cómo Llegar</h2>
+                    <p class="como-llegar-descripcion">
+                        Descubrí las mejores opciones para llegar a ALTO RECOLETA en transporte público o en auto.
+                    </p>
+                    <div class="ubicacion-detalle">
+                        <p class="direccion">Junín 1670, C1113AAR Cdad. Autónoma de Buenos Aires, Recoleta</p>
+                    </div>
+                    <a href="https://maps.google.com/?q=Junín+1670,+Buenos+Aires" target="_blank" rel="noopener" class="btn-primario">Ver en Maps</a>
+                </div>
+                <div class="como-llegar-mapa">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3284.0!2d-58.3968!3d-34.5965!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bcca8e4e0b1234%3A0xabcdef1234567890!2sJun%C3%ADn%201670%2C%20C1113AAR%20CABA!5e0!3m2!1ses!2sar!4v1634567890123!5m2!1ses!2sar" 
+                        width="600" 
+                        height="450" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy"
+                        title="Mapa de ubicación de ALTO RECOLETA">
+                    </iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>© 2025 ALTO RECOLETA - Derechos Reservados</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
